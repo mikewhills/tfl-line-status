@@ -30,7 +30,7 @@ jobs:
       - name: Install packages
         run: |
           Rscript -e 'install.packages(
-            c("jsonlite", "dplyr", "purrr",
+            c("pacman", "jsonlite", "dplyr", "purrr",
               "tibble", "readr", "stringr"),
             repos = "https://cloud.r-project.org"
           )'
