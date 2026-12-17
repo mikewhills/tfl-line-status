@@ -1,12 +1,12 @@
 Line,Status,Line,Status
-Bakerloo,Good service,DLR,Good service
-Central,Minor delays,Elizabeth Line,Good service
+Bakerloo,Severe delays,DLR,Good service
+Central,Minor delays,Elizabeth Line,Severe delays
 Circle,Good service,Liberty,Good service
 District,Good service,Lioness,Good service
 Hammersmith & City,Good service,Mildmay,Good service
 Jubilee,Good service,Suffragette,Good service
-Metropolitan,Good service,Tram,Minor delays
-Northern,Severe delays,Weaver,Good service
+Metropolitan,Good service,Tram,Good service
+Northern,Minor delays,Weaver,Good service
 Piccadilly,Good service,Windrush,Good service
 Victoria,Good service,,
 Waterloo & City,Good service,,
