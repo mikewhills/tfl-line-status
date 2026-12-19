@@ -1,11 +1,11 @@
 Line,Status,Line,Status
 Bakerloo,Severe delays; minor delays,DLR,Good service
-Central,Minor delays; severe delays,Elizabeth Line,Good service
-Circle,Minor delays,Liberty,Good service
-District,Severe delays,Lioness,Good service
-Hammersmith & City,Good service,Mildmay,Severe delays
+Central,Severe delays; minor delays,Elizabeth Line,Good service
+Circle,Good service,Liberty,Good service
+District,Minor delays; severe delays,Lioness,Good service
+Hammersmith & City,Minor delays,Mildmay,Severe delays; part suspended
 Jubilee,Good service,Suffragette,Good service
-Metropolitan,Minor delays,Tram,Good service
+Metropolitan,Good service,Tram,Good service
 Northern,Good service,Weaver,Good service
 Piccadilly,Good service,Windrush,Good service
 Victoria,Severe delays,,
