@@ -1,12 +1,12 @@
 Line,Status,Line,Status
-Bakerloo,Good service,DLR,Good service
-Central,Part closure,Elizabeth Line,Planned closure
-Circle,Severe delays,Liberty,Planned closure
-District,Part closure; part closure,Lioness,Planned closure
-Hammersmith & City,Part closure,Mildmay,Part closure
-Jubilee,Good service,Suffragette,Planned closure
-Metropolitan,Minor delays,Tram,Good service
-Northern,Good service,Weaver,Planned closure
-Piccadilly,Part closure,Windrush,Part closure; part closure
-Victoria,Good service,,
-Waterloo & City,Planned closure; planned closure,,
+Bakerloo,Service closed,DLR,Service closed
+Central,Service closed,Elizabeth Line,Planned closure; service closed
+Circle,Service closed,Liberty,Planned closure; service closed
+District,Part closure; part closure; service closed,Lioness,Planned closure; service closed
+Hammersmith & City,Part closure; service closed,Mildmay,Service closed
+Jubilee,Service closed,Suffragette,Planned closure; service closed
+Metropolitan,Service closed,Tram,Service closed
+Northern,Service closed,Weaver,Planned closure; service closed
+Piccadilly,Part closure; service closed,Windrush,Service closed
+Victoria,Service closed,,
+Waterloo & City,Planned closure; service closed,,
